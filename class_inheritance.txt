@@ -1,0 +1,26 @@
+class Vehicle{
+constructor(type,make,model,year,mileage=0){
+   this.type=type; 
+    this.make=make;
+    this.model=model;
+    this.year=year;
+    this.mileage=mileage;
+} 
+drive(distance){
+ this.mileage+= distance;
+ console.log(`${this.type} (${this.make}) (${this.model}) drove ${distance} km .Total mileage: ${this.mileage}km.`);
+} 
+get details(){
+    return `${this.type} ${this.make} ${this.model} -mileage:${this.mileage}km`;
+}
+
+}
+const car =  new Vehicle("Car","Hyundai","Sonata",2016);
+const truck = new Vehicle("Truck","GMC","Canyon",2023);
+const motorcycle =new Vehicle("Motorcycle","Suzuki","GSX-R",2020);
+car.drive(200);
+truck.drive(250);
+motorcycle.drive(100);
+console.log (car.details);
+console.log (truck.details);
+console.log (motorcycle.details);
